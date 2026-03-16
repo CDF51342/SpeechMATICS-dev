@@ -1,0 +1,16 @@
+# EDA
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Training
+torch
+torchaudio
+torchcodec
+transformers
+tqdm
+
+# EDA audio
+librosa
+soundfile
