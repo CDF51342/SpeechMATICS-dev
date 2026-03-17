@@ -1,0 +1,7 @@
+feature,p-value,effect_size,significativo
+pitch_median,0.0,0.1129,✓
+pitch_mean,0.0,0.112,✓
+voiced_ratio,0.0003,0.0585,✓
+pitch_range,0.05592,0.0314,✗
+pitch_slope_end,0.5719,0.0095,✗
+pitch_std,0.72121,0.0059,✗

@@ -1,5 +1,6 @@
 # EDA
 pandas
+pyarrow
 scikit-learn
 matplotlib
 seaborn
@@ -8,7 +9,10 @@ seaborn
 torch
 torchaudio
 torchcodec
+datasets
 transformers
+sentence-transformers
+accelerate>=1.1.0
 tqdm
 
 # EDA audio

@@ -1,0 +1,5 @@
+,tempo_bpm,tempo_bpm,tempo_bpm,tempo_bpm,tempo_bpm,tempo_bpm,tempo_bpm,tempo_bpm,onset_strength_mean,onset_strength_mean,onset_strength_mean,onset_strength_mean,onset_strength_mean,onset_strength_mean,onset_strength_mean,onset_strength_mean,onset_strength_std,onset_strength_std,onset_strength_std,onset_strength_std,onset_strength_std,onset_strength_std,onset_strength_std,onset_strength_std
+,count,mean,std,min,25%,50%,75%,max,count,mean,std,min,25%,50%,75%,max,count,mean,std,min,25%,50%,75%,max
+label,,,,,,,,,,,,,,,,,,,,,,,,
+ironia,2582.0,130.2321,25.7958,64.6552,117.1875,125.0,144.2308,312.5,2582.0,2.5962,0.3269,1.5287,2.4126,2.595,2.7791,4.8548,2582.0,2.8631,0.6716,1.208,2.4253,2.7755,3.1742,7.2625
+no_ironia,2508.0,129.6434,26.0115,60.4839,110.2941,125.0,144.2308,312.5,2508.0,2.566,0.3278,1.3094,2.3898,2.5813,2.7507,5.5572,2508.0,2.8366,0.6346,1.0822,2.4277,2.7794,3.1839,8.416

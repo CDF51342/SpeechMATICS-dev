@@ -1,0 +1,5 @@
+,duracion_s,duracion_s,duracion_s,duracion_s,duracion_s,duracion_s,duracion_s,duracion_s,rms,rms,rms,rms,rms,rms,rms,rms,zcr,zcr,zcr,zcr,zcr,zcr,zcr,zcr,silence_ratio,silence_ratio,silence_ratio,silence_ratio,silence_ratio,silence_ratio,silence_ratio,silence_ratio
+,count,mean,std,min,25%,50%,75%,max,count,mean,std,min,25%,50%,75%,max,count,mean,std,min,25%,50%,75%,max,count,mean,std,min,25%,50%,75%,max
+label,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ironia,2582.0,3.1971,2.6938,0.262,1.5435,2.436,4.038,31.213,2582.0,0.1559,0.0387,0.06,0.1299,0.1521,0.1763,0.4138,2582.0,0.1136,0.0333,0.0323,0.0929,0.1088,0.1278,0.4919,2582.0,0.0258,0.0494,0.0,0.0,0.0,0.0312,0.5213
+no_ironia,2508.0,3.7839,3.0124,0.282,1.792,2.956,4.8635,41.534,2508.0,0.1483,0.0373,0.0423,0.1225,0.1455,0.1696,0.4906,2508.0,0.11,0.033,0.0345,0.0896,0.1038,0.1237,0.5207,2508.0,0.0332,0.0539,0.0,0.0,0.0109,0.0444,0.4423

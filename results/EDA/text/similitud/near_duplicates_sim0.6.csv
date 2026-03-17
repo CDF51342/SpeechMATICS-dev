@@ -1,0 +1,160 @@
+sim_jaccard,id_ironia,id_no_ironia,texto_ironia,texto_no_ironia,palabras_solo_en_ironia,palabras_solo_en_no_ironia,n_palabras_dif
+1.0,253,235,Es espectacular.,Es espectacular.,,,0
+1.0,253,1078,Es espectacular.,Es espectacular.,,,0
+1.0,629,3798,Tengo miedo.,"Sí, sí, sí, hay miedo, hay miedo.",,,0
+1.0,726,235,Eso fue espectacular.,Es espectacular.,,,0
+1.0,726,1078,Eso fue espectacular.,Es espectacular.,,,0
+1.0,750,4401,Mentira. Es mentira.,"¡Ah, qué mentira!",,,0
+1.0,819,3798,Yo sé que nos da miedo a todos.,"Sí, sí, sí, hay miedo, hay miedo.",,,0
+1.0,836,1481,"Sí, sí, la madre que lo parió.",La madre que me parió.,,,0
+1.0,836,4396,"Sí, sí, la madre que lo parió.",La madre que me parió.,,,0
+1.0,1234,4797,Exacto.,"Sí, exacto.",,,0
+1.0,1234,4919,Exacto.,Exacto.,,,0
+1.0,1453,967,"Claro, claro, claro.","¿Qué? Sí, claro.",,,0
+1.0,1453,5656,"Claro, claro, claro.",Claro.,,,0
+1.0,1506,4455,"Esto va a ser un poco duro, ¿eh?",Ha sido muy duro.,,,0
+1.0,1718,2776,La verdad es que sí.,"La de 759 000, ¿verdad?",,,0
+1.0,1718,5478,La verdad es que sí.,La verdad es que sí.,,,0
+1.0,1820,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,1820,5656,Claro.,Claro.,,,0
+1.0,1978,2209,Kingdom Hearts 3.,Kingdom Hearts 3.,,,0
+1.0,2232,3201,"Correcto, IA.",Correcto.,,,0
+1.0,2232,4239,"Correcto, IA.",Correcto.,,,0
+1.0,2232,4723,"Correcto, IA.",Correcto.,,,0
+1.0,2286,5308,Hacer un podcast.,¿Y eso qué tiene que ver con el podcast?,,,0
+1.0,2375,1170,"Bueno, está bien",Pero bueno.,,,0
+1.0,2375,3150,"Bueno, está bien",Con lo bueno.,,,0
+1.0,2375,5489,"Bueno, está bien",Pero bueno.,,,0
+1.0,2409,4797,Exacto.,"Sí, exacto.",,,0
+1.0,2409,4919,Exacto.,Exacto.,,,0
+1.0,2493,3171,Ya ves.,Ya ves...,,,0
+1.0,2506,2776,"Sí, ¿verdad?","La de 759 000, ¿verdad?",,,0
+1.0,2506,5478,"Sí, ¿verdad?",La verdad es que sí.,,,0
+1.0,2553,2776,¿Verdad?,"La de 759 000, ¿verdad?",,,0
+1.0,2553,5478,¿Verdad?,La verdad es que sí.,,,0
+1.0,2582,2776,"Ah, ah, es verdad.","La de 759 000, ¿verdad?",,,0
+1.0,2582,5478,"Ah, ah, es verdad.",La verdad es que sí.,,,0
+1.0,2629,4797,Exacto.,"Sí, exacto.",,,0
+1.0,2629,4919,Exacto.,Exacto.,,,0
+1.0,2671,967,"Claro, claro.","¿Qué? Sí, claro.",,,0
+1.0,2671,5656,"Claro, claro.",Claro.,,,0
+1.0,2738,4927,"Y por lo que sea, ¿no?",O sea...,,,0
+1.0,2747,4797,Exacto.,"Sí, exacto.",,,0
+1.0,2747,4919,Exacto.,Exacto.,,,0
+1.0,2784,2225,"Sí, el 10% de eso va a ser rico, rico…",Está muy rico todo.,,,0
+1.0,2863,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,2863,5656,Claro.,Claro.,,,0
+1.0,2869,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,2869,5656,Claro.,Claro.,,,0
+1.0,2926,4797,Exacto.,"Sí, exacto.",,,0
+1.0,2926,4919,Exacto.,Exacto.,,,0
+1.0,2950,4709,Un saludo.,Un saludo.,,,0
+1.0,2983,4361,Yo no entiendo nada.,Ya entiendo.,,,0
+1.0,2983,4400,Yo no entiendo nada.,No lo entiendo.,,,0
+1.0,3003,5492,Va a ser bonito bonito.,Está todo bonito.,,,0
+1.0,3003,5515,Va a ser bonito bonito.,Es muy bonito.,,,0
+1.0,3046,258,Puede ser por muchas cosas.,Es que son muchas cosas,,,0
+1.0,3210,3171,Ya ves.,Ya ves...,,,0
+1.0,3231,4732,"Oh, espero que sí.",Es lo que espero.,,,0
+1.0,3249,4797,Exacto.,"Sí, exacto.",,,0
+1.0,3249,4919,Exacto.,Exacto.,,,0
+1.0,3273,967,Claro que sí.,"¿Qué? Sí, claro.",,,0
+1.0,3273,5656,Claro que sí.,Claro.,,,0
+1.0,3382,1446,"¡Ah, esa! Vale.",Vale.,,,0
+1.0,3382,2373,"¡Ah, esa! Vale.","Ah, vale.",,,0
+1.0,3382,3658,"¡Ah, esa! Vale.","Vale, la tengo.",,,0
+1.0,3382,4317,"¡Ah, esa! Vale.","Vale, vale.",,,0
+1.0,3382,5953,"¡Ah, esa! Vale.","Vale, ya no",,,0
+1.0,3509,4797,Exacto.,"Sí, exacto.",,,0
+1.0,3509,4919,Exacto.,Exacto.,,,0
+1.0,3529,3201,Correcto.,Correcto.,,,0
+1.0,3529,4239,Correcto.,Correcto.,,,0
+1.0,3529,4723,Correcto.,Correcto.,,,0
+1.0,3597,4920,Nunca.,"No, ese nunca",,,0
+1.0,3597,4921,Nunca.,Eso nunca.,,,0
+1.0,3688,4920,Nunca.,"No, ese nunca",,,0
+1.0,3688,4921,Nunca.,Eso nunca.,,,0
+1.0,4038,4127,Eso es un problema tuyo.,No hay problema.,,,0
+1.0,4134,4797,Exacto.,"Sí, exacto.",,,0
+1.0,4134,4919,Exacto.,Exacto.,,,0
+1.0,4146,4737,Por supuesto.,Por supuesto.,,,0
+1.0,4146,5034,Por supuesto.,"Por supuesto, por supuesto",,,0
+1.0,4151,4797,Exacto.,"Sí, exacto.",,,0
+1.0,4151,4919,Exacto.,Exacto.,,,0
+1.0,4161,4797,"Exacto, exacto.","Sí, exacto.",,,0
+1.0,4161,4919,"Exacto, exacto.",Exacto.,,,0
+1.0,4203,5682,Estoy de acuerdo.,"Es que estoy de acuerdo, pero...",,,0
+1.0,4253,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,4253,5656,Claro.,Claro.,,,0
+1.0,4303,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,4303,5656,Claro.,Claro.,,,0
+1.0,4338,967,Está claro.,"¿Qué? Sí, claro.",,,0
+1.0,4338,5656,Está claro.,Claro.,,,0
+1.0,4404,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,4404,5656,Claro.,Claro.,,,0
+1.0,4416,4797,Exacto.,"Sí, exacto.",,,0
+1.0,4416,4919,Exacto.,Exacto.,,,0
+1.0,4429,1170,Bueno.,Pero bueno.,,,0
+1.0,4429,3150,Bueno.,Con lo bueno.,,,0
+1.0,4429,5489,Bueno.,Pero bueno.,,,0
+1.0,4462,2815,Es una puta locura.,Es una puta locura.,,,0
+1.0,4741,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,4741,5656,Claro.,Claro.,,,0
+1.0,4764,4797,Exacto.,"Sí, exacto.",,,0
+1.0,4764,4919,Exacto.,Exacto.,,,0
+1.0,4776,948,Exactamente.,Exactamente,,,0
+1.0,4831,3171,¿Ves?,Ya ves...,,,0
+1.0,4833,4797,Exacto.,"Sí, exacto.",,,0
+1.0,4833,4919,Exacto.,Exacto.,,,0
+1.0,4849,4737,Por supuesto.,Por supuesto.,,,0
+1.0,4849,5034,Por supuesto.,"Por supuesto, por supuesto",,,0
+1.0,4853,3201,Correcto.,Correcto.,,,0
+1.0,4853,4239,Correcto.,Correcto.,,,0
+1.0,4853,4723,Correcto.,Correcto.,,,0
+1.0,4876,4797,Exacto.,"Sí, exacto.",,,0
+1.0,4876,4919,Exacto.,Exacto.,,,0
+1.0,4882,967,"Claro, claro.","¿Qué? Sí, claro.",,,0
+1.0,4882,5656,"Claro, claro.",Claro.,,,0
+1.0,4964,554,Ya te lo pasaré.,Las pasaré.,,,0
+1.0,4967,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,4967,5656,Claro.,Claro.,,,0
+1.0,4969,3201,Correcto.,Correcto.,,,0
+1.0,4969,4239,Correcto.,Correcto.,,,0
+1.0,4969,4723,Correcto.,Correcto.,,,0
+1.0,4977,3201,Correcto.,Correcto.,,,0
+1.0,4977,4239,Correcto.,Correcto.,,,0
+1.0,4977,4723,Correcto.,Correcto.,,,0
+1.0,4985,1446,"Vale, vale.",Vale.,,,0
+1.0,4985,2373,"Vale, vale.","Ah, vale.",,,0
+1.0,4985,3658,"Vale, vale.","Vale, la tengo.",,,0
+1.0,4985,4317,"Vale, vale.","Vale, vale.",,,0
+1.0,4985,5953,"Vale, vale.","Vale, ya no",,,0
+1.0,4997,4797,Exacto.,"Sí, exacto.",,,0
+1.0,4997,4919,Exacto.,Exacto.,,,0
+1.0,5005,967,"Claro, claro.","¿Qué? Sí, claro.",,,0
+1.0,5005,5656,"Claro, claro.",Claro.,,,0
+1.0,5274,560,"El mío más fácil, el mío más fácil.",Es fácil.,,,0
+1.0,5306,4466,¿No lo eres?,Eres tú.,,,0
+1.0,5418,121,Muy saludable.,Y saludable en sí.,,,0
+1.0,5540,4797,Exacto.,"Sí, exacto.",,,0
+1.0,5540,4919,Exacto.,Exacto.,,,0
+1.0,5663,967,Claro.,"¿Qué? Sí, claro.",,,0
+1.0,5663,5656,Claro.,Claro.,,,0
+1.0,5667,4889,"Ok, voy a ver.",No voy a ver esto.,,,0
+1.0,5667,5525,"Ok, voy a ver.",No sé qué voy a hacer.,,,0
+1.0,5842,2543,"Oh, cómo. Sí, sí.","Uf, cómo está.",,,0
+1.0,5842,4210,"Oh, cómo. Sí, sí.",¿Cómo?,,,0
+1.0,5947,967,"Claro, eso puede ser, puede ser también.","¿Qué? Sí, claro.",,,0
+1.0,5947,5656,"Claro, eso puede ser, puede ser también.",Claro.,,,0
+0.667,964,5491,"A ver, aquí tenemos metro. No está acabado…",Tenemos esto ya acabado.,metro,,1
+0.667,1963,2209,O cualquiera de Kingdom Hearts 3.,Kingdom Hearts 3.,cualquiera,,1
+0.667,2531,4046,Tiene que serlo. No tendría sentido.,Eso tendría más sentido.,serlo,,1
+0.667,2954,2832,"Claro, porque era baño social.",¡Un baño social!,claro,,1
+0.667,3977,4011,"Gato es perro, sí.",¿Qué gato tienes que es perro?,,tienes,1
+0.667,4006,3274,No tienes ni puta idea.,No tengo ni puta idea.,tienes,,1
+0.667,4047,4011,¿Pero eso es perro o es gato?,¿Qué gato tienes que es perro?,,tienes,1
+0.667,4410,5905,Bastante fácil.,Ese es bastante más fácil de conseguir que la otra.,,conseguir,1
+0.6,1592,5288,"Pero tú puedes decir que no eres tú, que es IA.",Pero puedes hacer rebranding y decir que eres Draculaura.,,draculaura | rebranding,2
+0.6,2482,2480,"No sé por qué, porque la estructura está en perfecto estado.","Atento, Eric. La estructura está en perfecto estado.",,atento | eric,2
+0.6,3657,3591,Yo ahora mismo estoy fiero.,"Yo ahora mismo lo estoy viendo y están bien, pero...",fiero,viendo,2
+0.6,5554,3591,"No, estoy nervioso ahora mismo.","Yo ahora mismo lo estoy viendo y están bien, pero...",nervioso,viendo,2

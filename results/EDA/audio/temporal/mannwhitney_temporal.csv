@@ -1,0 +1,5 @@
+feature,Mann-Whitney U,p-value,effect_size,significativo
+duracion_s,2787831.5,0.0,0.139,✓
+rms,3601822.5,0.0,0.1124,✓
+zcr,3520322.5,0.0,0.0872,✓
+silence_ratio,2880877.5,0.0,0.1102,✓
