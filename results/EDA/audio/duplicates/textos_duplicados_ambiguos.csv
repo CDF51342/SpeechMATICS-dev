@@ -1,0 +1,62 @@
+grupo_id,id,label,transcripcion
+0,3529,ironia,Correcto.
+0,4853,ironia,Correcto.
+0,4969,ironia,Correcto.
+0,4977,ironia,Correcto.
+0,3201,no_ironia,Correcto.
+0,4239,no_ironia,Correcto.
+0,4723,no_ironia,Correcto.
+1,253,ironia,Es espectacular.
+1,235,no_ironia,Es espectacular.
+1,1078,no_ironia,Es espectacular.
+2,4462,ironia,Es una puta locura.
+2,2815,no_ironia,Es una puta locura.
+3,1234,ironia,Exacto.
+3,2409,ironia,Exacto.
+3,2629,ironia,Exacto.
+3,2747,ironia,Exacto.
+3,2926,ironia,Exacto.
+3,3249,ironia,Exacto.
+3,3509,ironia,Exacto.
+3,4134,ironia,Exacto.
+3,4151,ironia,Exacto.
+3,4416,ironia,Exacto.
+3,4764,ironia,Exacto.
+3,4833,ironia,Exacto.
+3,4876,ironia,Exacto.
+3,4997,ironia,Exacto.
+3,5540,ironia,Exacto.
+3,4919,no_ironia,Exacto.
+4,1978,ironia,Kingdom Hearts 3.
+4,2209,no_ironia,Kingdom Hearts 3.
+5,1718,ironia,La verdad es que sí.
+5,5478,no_ironia,La verdad es que sí.
+6,5015,ironia,No.
+6,2416,no_ironia,No.
+7,4146,ironia,Por supuesto.
+7,4849,ironia,Por supuesto.
+7,4737,no_ironia,Por supuesto.
+8,4823,ironia,"Sí, sí, sí, sí."
+8,4726,no_ironia,"Sí, sí, sí, sí."
+9,2716,ironia,"Sí, sí, sí."
+9,3174,ironia,"Sí, sí, sí."
+9,2810,no_ironia,"Sí, sí, sí."
+9,2934,no_ironia,"Sí, sí, sí."
+9,5033,no_ironia,"Sí, sí, sí."
+10,2830,ironia,Sí.
+10,2837,ironia,Sí.
+10,3367,ironia,Sí.
+10,3707,ironia,Sí.
+10,4175,ironia,Sí.
+10,4774,ironia,Sí.
+10,5481,ironia,Sí.
+10,5648,ironia,Sí.
+10,2883,no_ironia,Sí.
+10,3640,no_ironia,Sí.
+10,3661,no_ironia,Sí.
+10,3665,no_ironia,Sí.
+10,4384,no_ironia,Sí.
+11,2950,ironia,Un saludo.
+11,4709,no_ironia,Un saludo.
+12,4985,ironia,"Vale, vale."
+12,4317,no_ironia,"Vale, vale."

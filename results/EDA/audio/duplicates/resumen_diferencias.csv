@@ -1,0 +1,13 @@
+feature,media_diff,mediana_diff,pct_ironia_mayor,p_wilcoxon,consistente
+onset_strength_mean,0.4625,0.4121,76.9,0.05737,↑ ironia
+rms,0.0283,0.0102,61.5,0.1272,ambiguo
+mfcc_1_std,9.8169,2.6103,53.8,0.21631,ambiguo
+zcr,-0.0079,0.0001,53.8,0.78687,ambiguo
+pitch_std,10.4565,2.6943,50.0,0.375,ambiguo
+pitch_range,22.4776,6.8892,50.0,0.375,ambiguo
+spectral_centroid,-65.1421,-36.5059,46.2,0.68481,ambiguo
+spectral_flatness,-0.0082,-0.0002,46.2,0.21631,ambiguo
+voiced_ratio,-0.1674,-0.1128,38.5,0.27344,ambiguo
+pitch_slope_end,1.8034,-0.8204,33.3,,ambiguo
+tempo_bpm,-14.3929,0.0,30.8,0.54688,↓ ironia
+silence_ratio,0.0045,0.0,23.1,0.625,ambiguo

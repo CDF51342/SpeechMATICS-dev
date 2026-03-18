@@ -1,0 +1,13 @@
+feature,ironia,no_ironia
+pitch_std,19.449,20.8312
+pitch_range,68.7,56.9573
+pitch_slope_end,-0.5545,-0.0387
+rms,0.1607,0.1524
+mfcc_1_std,83.2484,75.4236
+spectral_centroid,1542.5599,1755.8945
+spectral_flatness,0.0146,0.0207
+silence_ratio,0.0,0.0
+voiced_ratio,0.9099,0.8506
+onset_strength_mean,2.9697,2.6028
+tempo_bpm,133.9286,133.9286
+zcr,0.1176,0.1162
